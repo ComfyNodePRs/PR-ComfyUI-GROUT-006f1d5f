@@ -1,0 +1,6 @@
+torch>=2.0.0
+segmentation-models-pytorch>=0.3.0
+huggingface_hub>=0.20.0
+numpy
+Pillow
+matplotlib
