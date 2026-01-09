@@ -2,6 +2,8 @@
 
 Custom ComfyUI nodes for **GROUT** (Geometric Reasoning Over Unstructured Tessellations) - a deep learning model for detecting and segmenting grout lines in mosaic images.
 
+![Preview](Workflows/preview.png)
+
 ## Nodes
 
 ### GROUT Segmentation
